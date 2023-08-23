@@ -6,4 +6,4 @@ Create simple and easy to use GUIs.
 
 ## ItemBuilder:
 Create ItemStacks with a simple and easy to use chained builder.     
-[**Wiki**](), [**JavaDocs**](), [**Code**]()
+[**Wiki**](https://github.com/ShaneBeee/JavaSnippets/wiki/ItemBuilder), [**JavaDocs**](https://shanebeee.github.io/JavaSnippets/com/shanebeestudios/snippets/item/ItemBuilder.html), [**Code**](https://github.com/ShaneBeee/JavaSnippets/blob/master/src/main/java/com/shanebeestudios/snippets/item/ItemBuilder.java)
