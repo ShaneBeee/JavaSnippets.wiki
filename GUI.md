@@ -2,7 +2,20 @@ Create simple GUIs
 
 ## [**GUI JavaDocs**](https://shanebeee.github.io/JavaSnippets/com/shanebeestudios/snippets/gui/GUI.html)
 
-## Examples
+## Setup:
+Before using, make sure to setup your plugin for the GUI class (this is used for event listeners)   
+Example (in your plugin's main class):
+```java
+public class MyPlugin extends JavaPlugin {
+
+    @Override
+    public void onEnable() {
+        GUI.setPlugin(this);
+    }
+
+}
+```
+## Examples:
 
 In this example we create a simple custom GUI as a builder to do the following:
 - Fill all the slots with an item (in this case I used black stained glass pane)
